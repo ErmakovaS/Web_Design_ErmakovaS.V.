@@ -12,6 +12,7 @@
 ## Ссылки на проект
 
 – [Опубликованный сайт](URL_GITHUB_PAGES)
+
 – [Дизайн и прототип в Figma](https://www.figma.com/design/qyrPOzzCbiSEtU4bFCntrX/Untitled?node-id=456-6140)
 
 ## Дизайн-концепция
