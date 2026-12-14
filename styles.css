@@ -1,0 +1,652 @@
+@font-face {
+    font-family: "Geometria";
+    src: url("fonts/geometria_light.otf") format("opentype");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Geometria";
+    src: url("fonts/geometria_medium.otf") format("opentype");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Geometria";
+    src: url("fonts/geometria_bold.otf") format("opentype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+:root {
+    --blue: #062b70;
+    --ink: #082d72;
+    --pale: #f3f6fa;
+    --button-hover: #16458f;
+    --button-active: #e7a300;
+    --apartments-inset: clamp(0px, 8.5vw, 114px);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    color: var(--ink);
+    background: #fff;
+    font-family: Geometria, Arial, sans-serif;
+    font-weight: 500;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin-top: 0;
+}
+
+h1,
+h2,
+h3 {
+    font-family: Geometria, Arial, sans-serif;
+    font-weight: 500;
+}
+
+h1 {
+    margin-bottom: 16px;
+    font-size: clamp(32px, 3vw, 40px);
+    line-height: 1.24;
+    letter-spacing: -1.2px;
+}
+
+h2 {
+    font-size: clamp(28px, 2.8vw, 37px);
+    line-height: 1.25;
+    letter-spacing: -1px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1360px;
+    margin-inline: auto;
+    padding-inline: clamp(16px, 3vw, 24px);
+}
+
+
+/* Основное оформление кнопок */
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 210px;
+    height: 48px;
+    padding: 0 30px;
+    border: 0;
+    border-radius: 28px;
+    background-color: var(--blue);
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+/* Наведение на кнопку */
+.button:hover {
+    background-color: var(--button-hover);
+}
+
+/* Нажатие на кнопку */
+.button:active {
+    background-color: var(--button-active);
+}
+
+.header__button {
+    min-width: 210px;
+    flex: 0 1 210px;
+}
+
+
+.header {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px clamp(20px, 5vw, 80px);
+    min-height: 114px;
+    height: auto;
+    padding-block: 24px;
+}
+
+.logo img {
+    display: block;
+    width: 147px;
+    height: auto;
+}
+
+.nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 28px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    color: #505d71;
+    font-size: 18px;
+}
+
+.nav .active {
+    font-weight: 500;
+}
+
+
+.hero {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    min-height: clamp(520px, 52vw, 706px);
+    height: auto;
+    padding: clamp(24px, 3.5vw, 47px) clamp(24px, 8.5vw, 114px);
+    overflow: hidden;
+    border-radius: 40px;
+    color: #fff;
+    isolation: isolate;
+}
+
+.hero__image {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scaleX(-1);
+}
+
+.hero__shade {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.74) 0%,
+        rgba(0, 0, 0, 0.43) 36%,
+        rgba(0, 0, 0, 0) 68%
+    );
+}
+
+.hero__tabs {
+    position: relative;
+    top: auto;
+    left: auto;
+    z-index: 2;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.hero__tabs a {
+    padding: 12px 31px;
+    border-radius: 28px;
+    background: rgba(2, 31, 82, 0.9);
+    color: #fff;
+    font-size: 15px;
+}
+
+.hero__content {
+    position: relative;
+    top: auto;
+    left: auto;
+    z-index: 2;
+    max-width: 100%;
+    margin-top: clamp(48px, 4.5vw, 78px);
+}
+
+.hero__content p {
+    margin-bottom: clamp(36px, 4.5vw, 78px);
+    color: #fff;
+    font-size: 17px;
+    line-height: 1.45;
+}
+
+
+.booking {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: clamp(48px, 8vw, 120px);
+    padding: clamp(72px, 9vw, 134px) clamp(0px, 8.5vw, 115px)
+        clamp(88px, 12vw, 176px);
+}
+
+.booking__text,
+.booking__steps {
+    flex: 1 1 340px;
+    width: auto;
+    min-width: 0;
+}
+
+.booking__text h2 {
+    margin-bottom: 46px;
+}
+
+.booking p {
+    margin-bottom: 26px;
+    font-size: 17px;
+    line-height: 1.47;
+}
+
+.booking__steps {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    gap: 20px;
+    max-width: 422px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.booking__steps li {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    height: 73px;
+    padding: 0 23px;
+    border-radius: 40px;
+    background: var(--blue);
+    color: #fff;
+    font-size: 18px;
+}
+
+.booking__steps span {
+    font-size: 19px;
+}
+
+
+.apartments {
+    overflow: visible;
+    padding: clamp(48px, 7vw, 98px) var(--apartments-inset)
+        clamp(40px, 4vw, 58px);
+    border-radius: 30px;
+    background: var(--pale);
+}
+
+.apartments__head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin-bottom: 45px;
+}
+
+.apartments__head h2 {
+    margin: 0;
+}
+
+.apartments__head p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+/* Карточка квартиры */
+.card {
+    --card-width: clamp(250px, 18vw, 325px);
+
+    position: relative;
+    isolation: isolate;
+    flex: 0 0 min(var(--card-width), 100%);
+    width: min(var(--card-width), 100%);
+    min-width: 0;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 325 / 439;
+    overflow: hidden;
+    border-radius: 22px;
+    background: #202020;
+    color: #fff;
+}
+
+.card > img {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.78) 0%,
+        rgba(0, 0, 0, 0.18) 48%,
+        rgba(0, 0, 0, 0) 72%
+    );
+    pointer-events: none;
+}
+
+/* Текст внутри карточки */
+.card__content {
+    position: relative;
+    z-index: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    height: 100%;
+    padding: clamp(18px, 1.5vw, 22px);
+    font-family: Geometria, Arial, sans-serif;
+    font-weight: 500;
+}
+
+.card__title {
+    width: 100%;
+    margin: 0;
+    overflow: hidden;
+    color: #fff;
+    font-family: Geometria, Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.1;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.card__meta {
+    width: 100%;
+    margin: 6px 0 20px;
+    overflow: hidden;
+    color: #fff;
+    font-family: Geometria, Arial, sans-serif;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.3;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.card__price {
+    display: inline-block;
+    max-width: 100%;
+    margin-top: 2px;
+    overflow: hidden;
+    font-family: Geometria, Arial, sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 1.3;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.card__divider {
+    display: block;
+    height: 1px;
+    margin-bottom: 16px;
+    background: #fff;
+}
+
+.card__link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 0;
+    border-top: none;
+    color: #fff;
+    font-family: Geometria, Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.card__link span {
+    font-size: clamp(26px, 2vw, 34px);
+    line-height: 0.7;
+}
+
+.apartments__bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 28px;
+    margin-top: 20px;
+}
+
+.apartments__bottom .button {
+    flex: 1 1 250px;
+    width: auto;
+}
+
+
+.arrows {
+    display: flex;
+    gap: 20px;
+}
+
+.arrows button {
+
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background-color: var(--blue);
+    color: #fff;
+    font-family: Arial, sans-serif;
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 1;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+/* стрелка  */
+.arrows button:first-child::before {
+    content: "←";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    pointer-events: none;
+}
+
+.arrows button:last-child::before {
+    content: "→";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #fff;
+    pointer-events: none;
+}
+
+
+.reviews {
+    padding-block: clamp(72px, 10vw, 136px) clamp(112px, 11vw, 147px);
+    padding-inline: var(--apartments-inset);
+}
+
+.reviews h2 {
+    margin-bottom: 80px;
+}
+
+/* otzovi */
+.reviews__layout {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 110px 20px;
+}
+
+.reviews__intro {
+    flex: 1 1 280px;
+    min-width: 0;
+    max-width: 322px;
+}
+
+.quote {
+    height: 102px;
+    color: var(--blue);
+    font-family: Georgia, serif;
+    font-size: 143px;
+    line-height: 1;
+}
+
+.reviews__intro p {
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.reviews__intro .arrows {
+    margin-top: 63px;
+}
+
+
+.review {
+    position: relative;
+    flex: 1 1 360px;
+    max-width: 442px;
+    min-width: 0;
+    min-height: 226px;
+    padding: 46px clamp(16px, 3.4vw, 46px) 33px;
+    border-radius: 22px 22px 22px 0;
+    background: var(--pale);
+}
+
+.review::after {
+    content: "";
+    position: absolute;
+    bottom: -28px;
+    left: 0;
+    border-width: 28px 42px 0 0;
+    border-style: solid;
+    border-color: var(--pale) transparent transparent transparent;
+}
+
+.review p {
+    min-height: 91px;
+    margin-bottom: 24px;
+    font-size: 15px;
+    line-height: 1.35;
+}
+
+.review b {
+    color: #e7a300;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+.review__person {
+    position: absolute;
+    bottom: -82px;
+    left: 44px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    max-width: calc(100% - 44px);
+}
+
+.review__person img {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: #fff;
+    object-fit: cover;
+}
+
+.review__person span {
+    min-width: 0;
+    font-size: 17px;
+    white-space: normal;
+}
+
+.review__person small {
+    display: block;
+    font-size: 14px;
+}
+
+
+footer {
+    height: auto;
+    background: var(--blue);
+    color: #fff;
+}
+
+.footer__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    min-height: 118px;
+    height: auto;
+    padding-block: 28px;
+    font-size: 13px;
+}
+
+footer address {
+    font-size: 12px;
+    font-style: normal;
+    opacity: 0.72;
+}
+
+footer small {
+    opacity: 0.72;
+}
+
+
+
+.button:hover,
+.arrows button:hover {
+    background-color: var(--button-hover);
+}
+
+.button:active,
+.arrows button:active {
+    background-color: var(--button-active);
+}
+
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #e7a300;
+    outline-offset: 4px;
+}

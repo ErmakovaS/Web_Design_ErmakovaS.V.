@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Каталог квартир для посуточной аренды в Москве от AsaPro.">
+    <title>Квартиры в Москве — AsaPro</title>
+    <link rel="stylesheet" href="catalog.css">
+  </head>
+  <body>
+    <header class="site-header container">
+      <a class="brand" href="index.html" aria-label="AsaPro — на главную">
+        <img src="assets/catalog-logo.png" width="1280" height="423"
+          alt="AsaPro">
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html" aria-current="page">Каталог</a>
+        <a href="index.html#about">О компании</a>
+        <a href="index.html#contacts">Контакты</a>
+      </nav>
+      <button class="pill header-button" type="button">Забронировать</button>
+    </header>
+
+    <main class="container">
+      <section class="intro" aria-labelledby="catalog-title">
+        <h1 id="catalog-title">Квартиры в Москве</h1>
+        <form class="search" aria-label="Поиск квартир">
+          <fieldset class="search-fields" disabled aria-label="Фильтры каталога">
+            <input aria-label="Район" placeholder="Район">
+            <input aria-label="Даты" placeholder="Даты">
+            <input aria-label="Цена" placeholder="Цена">
+            <input class="guest-filter" aria-label="Количество гостей"
+              placeholder="Количество гостей">
+          </fieldset>
+          <button class="pill" type="button">Найти квартиру</button>
+        </form>
+      </section>
+
+      <section class="catalog" aria-label="Каталог квартир">
+        <div class="catalog-toolbar">
+          <span class="pill rental-type">
+            <span class="rental-type-icon"><img src="assets/rental-house.svg"
+              alt="" width="26" height="26"></span>
+            <span>Посуточно</span>
+          </span>
+        </div>
+        <div class="catalog-grid">
+          <article class="apartment-card">
+            <img src="assets/apartment-1.webp"
+              alt="Светлая гостиная с белым диваном и обеденной зоной">
+            <div class="card-content">
+              <h2>Светлая квартира</h2>
+              <p>Центральный округ · 50 м² · 4 гостя<br>
+                <span class="card-price">от 6 500 ₽/сут</span></p>
+              <button class="card-details" type="button" disabled>
+                Подробнее <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="apartment-card">
+            <img src="assets/apartment-2.webp"
+              alt="Спальня с декоративной росписью, лепниной и красной люстрой">
+            <div class="card-content">
+              <h2>Квартира в русском стиле</h2>
+              <p>Пресненский район · 64 м² · 5 гостей<br>
+                <span class="card-price">от 5 500 ₽/сут</span></p>
+              <button class="card-details" type="button" disabled>
+                Подробнее <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="apartment-card">
+            <img src="assets/apartment-3.webp"
+              alt="Светлая кухня с синим мрамором и синими стульями">
+            <div class="card-content">
+              <h2>Квартира с лепниной</h2>
+              <p>Район Хамовники · 48 м² · 4 гостя<br>
+                <span class="card-price">от 8 500 ₽/сут</span></p>
+              <button class="card-details" type="button" disabled>
+                Подробнее <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="apartment-card">
+            <img src="assets/apartment-4.webp"
+              alt="Столовая с прозрачными светильниками и серыми креслами">
+            <div class="card-content">
+              <h2>Невесомая квартира</h2>
+              <p>Район Фили · 57 м² · 6 гостей<br>
+                <span class="card-price">от 9 500 ₽/сут</span></p>
+              <button class="card-details" type="button" disabled>
+                Подробнее <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="apartment-card">
+            <img src="assets/apartment-5.webp"
+              alt="Современная серо-зеленая кухня с красными барными стульями">
+            <div class="card-content">
+              <h2>Яркая квартира</h2>
+              <p>Центральный округ · 50 м² · 4 гостя<br>
+                <span class="card-price">от 6 500 ₽/сут</span></p>
+              <button class="card-details" type="button" disabled>
+                Подробнее <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="apartment-card">
+            <img src="assets/apartment-6.webp"
+              alt="Просторная светлая кухня с островом и высокими окнами">
+            <div class="card-content">
+              <h2>Просторная квартира</h2>
+              <p>Пресненский район · 64 м² · 5 гостей<br>
+                <span class="card-price">от 5 500 ₽/сут</span></p>
+              <button class="card-details" type="button" disabled>
+                Подробнее <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="apartment-card">
+            <img src="assets/apartment-7.webp"
+              alt="Кухня в теплых песочных оттенках с мраморным фартуком">
+            <div class="card-content">
+              <h2>Своенравная квартира</h2>
+              <p>Район Хамовники · 48 м² · 4 гостя<br>
+                <span class="card-price">от 8 500 ₽/сут</span></p>
+              <button class="card-details" type="button" disabled>
+                Подробнее <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="apartment-card">
+            <img src="assets/apartment-8.webp"
+              alt="Деревянная кухня с бирюзовой картиной и темной барной стойкой">
+            <div class="card-content">
+              <h2>Стильная квартира</h2>
+              <p>Район Фили · 57 м² · 6 гостей<br>
+                <span class="card-price">от 9 500 ₽/сут</span></p>
+              <button class="card-details" type="button" disabled>
+                Подробнее <span aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid container">
+        <div class="footer-info">
+          <span>AsaPro</span>
+          <address><span>+7 (000) 000-00-00</span><a href="mailto:pochta@asapro.ru">pochta@asapro.ru</a></address>
+        </div>
+        <small>© 2026 AsaPro</small>
+      </div>
+    </footer>
+  </body>
+</html>

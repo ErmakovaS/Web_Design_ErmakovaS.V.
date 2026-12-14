@@ -1,0 +1,344 @@
+@font-face {
+  font-family: Geometria;
+  src: url("assets/geometria_medium.otf") format("opentype");
+  font-weight: 500;
+  font-display: swap;
+}
+
+:root {
+  --blue: #062b70;
+  --ink: #082d72;
+  --muted: #505d71;
+  --button-hover: #16458f;
+  --button-active: #e7a300;
+  --card-width: 325px;
+  --column-gap: clamp(.75rem, 1vw, 19.2px);
+  --available-width: min(85rem, calc(100% - 2rem));
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font: 500 1rem/1.35 Geometria, Arial, sans-serif;
+  font-synthesis: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button:disabled,
+input:disabled {
+  opacity: 1;
+}
+
+.container {
+  width: var(--available-width);
+  width: min(var(--available-width), calc(round(down, var(--available-width) + var(--column-gap), var(--card-width) + var(--column-gap)) - var(--column-gap)));
+  min-width: min(var(--available-width), var(--card-width));
+  margin-inline: auto;
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 114px;
+  padding-block: 24px;
+}
+
+.brand img {
+  display: block;
+  width: 147px;
+  height: auto;
+}
+
+.main-nav {
+  display: flex;
+  flex: 1 1 20rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .5rem clamp(.75rem, 2vw, 28px);
+  color: var(--muted);
+  font-size: 18px;
+}
+
+.pill {
+  display: inline-grid;
+  place-items: center;
+  min-height: 48px;
+  padding: .45rem clamp(1rem, 2vw, 30px);
+  border: 0;
+  border-radius: 28px;
+  background: var(--blue);
+  color: #fff;
+  font-size: 16px;
+  text-align: center;
+}
+
+button.pill {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button.pill:hover {
+  background-color: var(--button-hover);
+}
+
+button.pill:active {
+  background-color: var(--button-active);
+}
+
+button.pill:focus-visible {
+  outline: 3px solid var(--button-active);
+  outline-offset: 4px;
+}
+
+.header-button {
+  min-width: min(210px, 100%);
+  margin-inline-start: auto;
+}
+
+.search > .pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 210px;
+  height: 48px;
+  padding: 0 30px;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.intro {
+  padding-top: clamp(1.75rem, 2.62vw, 3.1rem);
+}
+
+h1 {
+  margin: 0 0 16px;
+  padding-inline-start: clamp(0rem, (100vw - 48rem) * .095, 7rem);
+  font-size: 40px;
+  line-height: 1.24;
+  letter-spacing: -1.2px;
+  font-weight: inherit;
+}
+
+.search {
+  display: grid;
+  justify-items: center;
+  gap: clamp(.9rem, 1.25vw, 1.5rem);
+}
+
+.search-fields {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .65rem clamp(.65rem, 2.1vw, 2.9rem);
+  width: min(100%, 52rem);
+  min-inline-size: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.search-fields input {
+  flex: none;
+  width: 156px;
+  max-width: 100%;
+  min-width: 0;
+  height: 48px;
+  padding: .5rem .75rem;
+  border: 1px solid #DBE0E8;
+  border-radius: 999px;
+  background: #fff;
+  font-size: 14px;
+}
+
+.search-fields .guest-filter {
+  width: 216px;
+}
+
+.search-fields input::placeholder {
+  color: #8C949E;
+  opacity: 1;
+}
+
+.catalog {
+  margin-top: clamp(1.75rem, 3.65vw, 4.35rem);
+}
+
+.catalog-toolbar {
+  display: grid;
+  justify-items: end;
+  margin-bottom: clamp(1rem, 1.6vw, 1.9rem);
+}
+
+.rental-type {
+  grid-template-columns: 38px 1fr;
+  width: 210px;
+  height: 48px;
+  min-height: 0;
+  padding: 0 5px;
+}
+
+.rental-type-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, min(100%, var(--card-width)));
+  grid-auto-rows: 1fr;
+  justify-content: center;
+  gap: clamp(1.25rem, 4.65vw, 5.5rem) var(--column-gap);
+}
+
+.apartment-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-self: stretch;
+  isolation: isolate;
+  min-width: 0;
+  aspect-ratio: 325 / 432;
+  border-radius: 22px;
+  background: #202020;
+  color: #fff;
+  overflow-wrap: anywhere;
+}
+
+.apartment-card::after,
+.card-content {
+  grid-area: 1 / 1;
+}
+
+.apartment-card > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+}
+
+.apartment-card::after {
+  content: "";
+  z-index: 0;
+  border-radius: inherit;
+  background: linear-gradient(0deg, rgb(0 0 0 / 78%), rgb(0 0 0 / 18%) 48%, transparent 72%);
+  pointer-events: none;
+}
+
+.card-content {
+  z-index: 1;
+  align-self: end;
+  min-width: 0;
+  padding: clamp(18px, 1.5vw, 22px);
+}
+
+.card-content h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: inherit;
+  line-height: 1.1;
+}
+
+.card-content p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.3;
+}
+
+.card-price {
+  display: inline-block;
+  margin-top: 2px;
+  font-size: 10px;
+  line-height: 1.3;
+}
+
+.card-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin-top: 20px;
+  padding: 16px 0 0;
+  border: 0;
+  border-top: 1px solid #FFFFFF;
+  background: transparent;
+  color: inherit;
+  font-size: 14px;
+  text-align: start;
+}
+
+.card-details span {
+  font-size: clamp(26px, 2vw, 34px);
+  line-height: .7;
+}
+
+.site-footer {
+  margin-top: clamp(2rem, 4.4vw, 5.3rem);
+  background: var(--blue);
+  color: #fff;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 20px;
+  min-height: 118px;
+  padding-block: 28px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.footer-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14.5rem), max-content));
+  align-items: center;
+  gap: .65rem 20px;
+}
+
+.footer-grid address {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem .75rem;
+  font-style: normal;
+  font-size: 12px;
+  opacity: .72;
+}
+
+.footer-grid small {
+  text-align: end;
+  font-size: inherit;
+  opacity: .72;
+}

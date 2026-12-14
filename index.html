@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AsaPro — аренда квартир</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="header container">
+      <a class="logo" href="#top" aria-label="AsaPro — на главную"><img src="assets/image-11.png" alt="AsaPro"></a>
+      <nav aria-label="Основная навигация">
+        <ul class="nav">
+          <li><a class="active" href="#top">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="#about">О компании</a></li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <a class="button header__button" href="#apartments">Забронировать</a>
+    </header>
+
+    <main id="top">
+      <section class="hero container" aria-labelledby="hero-title">
+        <img class="hero__image" src="assets/hero-apartment.png" alt="Современная квартира с видом на Москву">
+        <div class="hero__shade"></div>
+        <div class="hero__tabs">
+          <a href="#apartments">Посуточно</a>
+          <a href="#apartments">Долгосрочно</a>
+          <a href="#contacts">Сдать квартиру</a>
+        </div>
+        <div class="hero__content">
+          <h1 id="hero-title">Квартира<br>без сюрпризов</h1>
+          <p>Честные фото, прозрачные условия и квартиры<br>от одной проверенной управляющей компании.</p>
+          <a class="button" href="#apartments">Найти квартиру</a>
+        </div>
+      </section>
+
+      <section class="booking container" id="about" aria-labelledby="booking-title">
+        <div class="booking__text">
+          <h2 id="booking-title">Бронирование без<br>лишних шагов</h2>
+          <p>
+            Мы сделали процесс бронирования простым и понятным. Вы выбираете подходящую квартиру,
+            указываете даты проживания и отправляете заявку. Мы проверяем доступность и подтверждаем
+            бронирование.
+          </p>
+          <p>Никаких скрытых условий и неожиданных изменений — вы заранее знаете стоимость, сроки и условия проживания.</p>
+        </div>
+        <ol class="booking__steps">
+          <li>
+            <span>01</span>
+            Выберите квартиру
+          </li>
+          <li>
+            <span>02</span>
+            Укажите даты
+          </li>
+          <li>
+            <span>03</span>
+            Получите подтверждение
+          </li>
+        </ol>
+      </section>
+
+      <section class="apartments container" id="apartments" aria-labelledby="apartments-title">
+        <div class="apartments__head">
+          <h2 id="apartments-title">Популярные квартиры</h2>
+          <p>Посмотрите квартиры, которые чаще всего<br>выбирают наши гости.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <img src="assets/apartment-1.jpg" alt="Светлая современная квартира">
+            <div class="card__content">
+              <h3 class="card__title">Светлая квартира</h3>
+              <p class="card__meta">Центральный округ · 50 м² · 4 гостя<br><span class="card__price">от 6 500 ₽/сут</span></p>
+              <span class="card__divider"></span>
+              <a class="card__link" href="#contacts">Подробнее <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/apartment-2.jpg" alt="Квартира с выразительным классическим интерьером">
+            <div class="card__content">
+              <h3 class="card__title">Квартира а-ля рус</h3>
+              <p class="card__meta">Пресненский район · 64 м² · 3 гостя<br><span class="card__price">от 5 500 ₽/сут</span></p>
+              <span class="card__divider"></span>
+              <a class="card__link" href="#contacts">Подробнее <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/apartment-3.jpg" alt="Квартира с лепниной и синей кухней">
+            <div class="card__content">
+              <h3 class="card__title">Квартира с лепниной</h3>
+              <p class="card__meta">Район Хамовники · 48 м² · 4 гостя<br><span class="card__price">от 8 500 ₽/сут</span></p>
+              <span class="card__divider"></span>
+              <a class="card__link" href="#contacts">Подробнее <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/apartment-4.jpg" alt="Светлая квартира с обеденной зоной">
+            <div class="card__content">
+              <h3 class="card__title">Невесомая квартира</h3>
+              <p class="card__meta">Район Фили · 57 м² · 6 гостей<br><span class="card__price">от 9 500 ₽/сут</span></p>
+              <span class="card__divider"></span>
+              <a class="card__link" href="#contacts">Подробнее <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+        <div class="apartments__bottom">
+          <a class="button" href="catalog.html">В каталог</a>
+          <div class="arrows" role="group" aria-label="Навигация по каталогу">
+            <button aria-label="Предыдущие квартиры"></button>
+            <button aria-label="Следующие квартиры"></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews container" aria-labelledby="reviews-title">
+        <h2 id="reviews-title">Отзывы наших гостей</h2>
+        <div class="reviews__layout">
+          <div class="reviews__intro">
+            <div class="quote">“</div>
+            <p>
+              Для нас важно, чтобы<br>в квартире было действительно<br>комфортно — от
+              первого<br>сообщения до выезда. Вот что<br>говорят гости о своём опыте<br>проживания.
+            </p>
+            <div class="arrows">
+              <button aria-label="Предыдущий отзыв"></button>
+              <button aria-label="Следующий отзыв"></button>
+            </div>
+          </div>
+          <div class="review">
+            <p>
+              Квартира полностью соответствует фотографиям — всё чисто, красиво и продумано до мелочей.
+              Отдельно понравилось, насколько быстро и удобно прошло бронирование.
+            </p>
+            <b>★★★★★</b>
+            <div class="review__person">
+              <img src="assets/image-13.jpg" alt="Соня Ермакова">
+              <span>Соня Ермакова<small>3 дня назад</small></span>
+            </div>
+          </div>
+          <div class="review">
+            <p>
+              Очень приятная квартира и отличное расположение. Заселились без проблем, всё необходимое
+              было на месте, а команда всегда была на связи.
+            </p>
+            <b>★★★★★</b>
+            <div class="review__person">
+              <img src="assets/Дашафотка.jpg" alt="Дарья Гончаренко">
+              <span>Дарья Гончаренко<small>4 дня назад</small></span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="contacts">
+      <div class="container footer__content">
+        <strong>AsaPro</strong>
+        <address>+7 (000) 000-00-00 &nbsp; pochta@asapro.ru</address>
+        <small>© 2026 AsaPro</small>
+      </div>
+    </footer>
+  </body>
+</html>
