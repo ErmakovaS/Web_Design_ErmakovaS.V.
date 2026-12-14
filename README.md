@@ -16,9 +16,9 @@
 
 | Страница | HTML-файл | Технологии |
 | --- | --- | --- |
-| Главная | index.html | HTML5, CSS3, Flexbox |
-| Каталог квартир | catalog.html | HTML5, CSS3, CSS Grid |
-| Контакты | contacts.html | HTML5, CSS3, Bootstrap, JavaScript, Яндекс.Карты |
+| Главная | index.html | HTML, CSS, Flexbox |
+| Каталог квартир | catalog.html | HTML, CSS, CSS Grid |
+| Контакты | contacts.html | HTML, CSS, Bootstrap, JavaScript, Яндекс.Карты |
 
 ## Интерактивность
 
