@@ -37,4 +37,4 @@
 3. Запустить файл index.html в браузере.
 
 
-[Отчёт об ИИ](AI-REPORT.md)
+[Отчёт об ИИ](https://github.com/ErmakovaS/Web_Design_ErmakovaS.V./blob/main/AI-репорт.md)
