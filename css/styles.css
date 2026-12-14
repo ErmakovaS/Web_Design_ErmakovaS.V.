@@ -1,6 +1,6 @@
 @font-face {
     font-family: "Geometria";
-    src: url("fonts/geometria_light.otf") format("opentype");
+    src: url("../fonts/geometria_light.otf") format("opentype");
     font-weight: 300;
     font-style: normal;
     font-display: swap;
@@ -8,7 +8,7 @@
 
 @font-face {
     font-family: "Geometria";
-    src: url("fonts/geometria_medium.otf") format("opentype");
+    src: url("../fonts/geometria_medium.otf") format("opentype");
     font-weight: 500;
     font-style: normal;
     font-display: swap;
@@ -16,7 +16,7 @@
 
 @font-face {
     font-family: "Geometria";
-    src: url("fonts/geometria_bold.otf") format("opentype");
+    src: url("../fonts/geometria_bold.otf") format("opentype");
     font-weight: 700;
     font-style: normal;
     font-display: swap;
